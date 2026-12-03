@@ -1,0 +1,369 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0px;
+        }
+
+        .navigation {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: black;
+            color: white;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+        }
+
+        .user-info imag {
+            width: 70px;
+            height: 70px;
+        }
+
+        .title {
+            line-height: 0.5;
+        }
+
+        .nav-links {
+            width: 50%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .about-container {
+            background-color: rgb(0,0,0,0.93);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 3% 5%;
+        }
+
+        .about h1 {
+            font-size: 3.5rem;
+            margin: 0px;
+        }
+
+        .btn-group button {
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: inherit;
+        }
+
+        .btn-group a {
+            text-align: none;
+            text-decoration: none;
+            color: white;
+        }
+
+        .btn-group button:hover {
+            background-color: green;
+            border: none;
+        }
+
+
+        .project-container {
+            background-color: black;
+            color: white;
+            padding: 3% 5%;
+        }
+
+        .project-container h1,
+        .educational-container h1,.do-container,.do-container h1{
+            margin: 0px;
+            text-align: center;
+        }
+
+        .card-parent {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .do-card-parent{
+            background-color: rgb(0, 0, 0,93);
+            display: flex;
+            gap: 10px;
+        }
+
+        .card,.do-card {
+            padding: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.446);
+            background-color: rgb(128, 128,128,0.105);
+        }
+
+        .card img {
+            width: 250px;
+            height: 250px;
+        }
+        .do-card i{
+            font-size: 50px;
+            color: green;
+        }
+
+        .card p ,.do-card p{
+            color: gray;
+        }
+        .do-card{
+            flex: 1;
+            min-width: 0;
+            padding: 20px 10px;
+            text-align: center;
+            border: 1px solid gray;
+        }
+
+        .card button {
+            border: 1px solid gray;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: inherit;
+        }
+
+        .card a {
+            color: green;
+            text-decoration: none;
+        }
+        .do-container{
+            background-color: black;
+            color: white;
+            padding: 20px;
+        }
+
+        .educational-container {
+            background-color: rgba(0, 0, 0, 0.93);
+            padding: 3% 5%;
+            color: white;
+        }
+
+        .educational-container table,
+        .educational-container tr,
+        .educational-container th,
+        .educational-container td {
+            padding: 15px;
+            color: white;
+        }
+
+        .educational-container table {
+            width: 100%;
+            margin-top: 3%;
+        }
+
+        .educational-container th {
+            background-color: green;
+        }
+        .achivements-contact-container {
+            display: flex;
+            justify-content: space-evenly;
+            background-color: black;
+            color: gray;
+            padding: 3% 5%;
+            line-height: 1.5;
+        }
+
+        .achivements-container,.contact-container {
+            width: 40%;
+        }
+
+        .achivements-contact-container h1 {
+            margin: 0px;
+            color: white;
+        }
+
+        .achivements-container u1 {
+            margin: 0px;
+            padding: 0px;
+            list-style-type: none;
+        }
+
+        .achivements-contact-container i {
+            color: green;
+        }
+
+        .achivements-container {
+            border-width: thin;
+            border-right-style: solid;
+        }
+
+        .contact-container a {
+            color: rgba(181, 155, 155, 0.42);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navigation">
+        <div class="user-info">
+            <img src="https://www.placements.codegnan.com/codegnan-logo/circle-logo.webp" width="5%" alt="logo_image">
+            <div>
+                <h1>revathi</h1>
+                <p>web developer| student</p>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="">about</a>
+            <a href="">archivment</a>
+            <a href="">education</a>
+            <a href="">projects</a>
+            <a href="">contact</a>
+        </div>
+    </div>
+
+    <div class="about-container">
+        <div class="about">
+            <h1>hi iam <span style="color: green;">Revathi</span></h1>
+            <h2>i build simple and clean websites</h2>
+            <p>i am a web developer student who loves to build a responsive web pages</p>
+            <div class="btn-group">
+                <button>
+                    <a href="">view projects</a>
+                </button>
+                <button>
+                    <a href="">download</a>
+                </button>
+            </div>
+        </div>
+        <img src="./Screenshot 2026-11-22 224935.png" width="20%" alt="profile_picture" />
+
+    </div>
+    <div class="do-container">
+        <h1>What I DO ?</h1>
+        <div class="do-card-parent">
+            <div class="do-card">
+                <i class="fa-solid fa-desktop"></i>
+                <h3>Web Design</h3>
+                <p>Design clean and attractive websites that provide great user experiences</p>
+            </div>
+            <div class="do-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Development</h3>
+                <p>Build responsive and functional websites</p>
+            </div>
+            <div class="do-card">
+                <i class="fa-solid fa-palette"></i>
+                <h3>UI/UX Design</h3>
+                <p>Create simple user and friendly designs</p>
+            </div>
+            <div class="do-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>SEO&Analytics</h3>
+                <p>improve wesite visubility and track performance with smart strategies</p>
+            </div>
+            <div class="do-card">
+                <i class="fa-solid fa-rocket"></i>
+                <h3>Performance</h3>
+                <p>Optimize website for speed and ensure smooth performance</p>
+            </div>
+            <div class="do-card">
+                <i class="fa-solid fa-headphones"></i>
+                <h3>Support</h3>
+                <p>Provide support and maintenance to keep websites running smoothly</p>
+            </div>
+        </div>
+    </div>
+    <div class="project-container">
+        <h1>projects</h1>
+        <div class="card-parent">
+            <div class="card">
+                <img src="https://image.slidesharecdn.com/pawanresume-180425072002/75/SIMPLE-RESUME-FORMAT-1-2048.jpg"
+                    alt="portfolio" />
+                <h3>1.portfolio website</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                    Dolores assumenda ea commodi aliquid itaque sit inventore
+                    eos provident adipisci nostrum est veritatis natus,
+                    sed a repellat, rerum soluta corrupti nisi!</p>
+                <button><a href="">view project</a></button>
+            </div>
+            <div class="card">
+
+                <img src="https://img.magnific.com/free-vector/modern-register-now-web-offer-template-with-cursor-design_1017-62622.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt="registration" />
+                <h3>2.student registration form</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                    Dolores assumenda ea commodi aliquid itaque sit inventore
+                    eos provident adipisci nostrum est veritatis natus,
+                    sed a repellat, rerum soluta corrupti nisi!</p>
+                <button><a href="">view project</a></button>
+            </div>
+            <div class="card">
+                <img src="https://m.media-amazon.com/images/I/61NBrLwu9cL.jpg" alt="calculator" />
+                <h3>3.calculator</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                    Dolores assumenda ea commodi aliquid itaque sit inventore
+                    eos provident adipisci nostrum est veritatis natus,
+                    sed a repellat, rerum soluta corrupti nisi!</p>
+                <button><a href="">view project</a></button>
+
+            </div>
+        </div>
+    </div>
+    <div class="educational-container">
+        <h1>education</h1>
+        <table border="1px" style="border-collapse:collapse">
+            <tr>
+                <th>qualification</th>
+                <th>institution</th>
+                <th>year</th>
+                <th>location</th>
+                >
+            <tr>
+            </tr>
+            <td>Btech</td>
+            <td>lbrec</td>
+            <td>2015</td>
+            <td>bvrm</td>
+            </tr>
+            <tr>
+                <td>intermediate</td>
+                <td>mec</td>
+                <td>2012</td>
+                <td>kakl</td>
+            </tr>
+        </table>
+    </div>
+    <div class="achivements-contact-container">
+        <div class="achivements-container">
+            <h1>achivements</h1>
+            <ul>
+                <li><i class="fa-solid fa-circle-check"></i>Fundamentals</li>
+                <li><i class="fa-solid fa-circle-check"></i>Projects</li>
+                <li><i class="fa-solid fa-circle-check"></i>Problem Solving</li>
+                <li><i class="fa-solid fa-circle-check"></i>Learning</li>
+            </ul>
+        </div>
+        <div class="contact-container">
+            <h1>Contact</h1>
+            <div>
+                <i class="fa-solid fa-envelope"></i> Gmail: <a href="">revathikatta81@gmail.com</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-github"></i> Github: <a href="">https://www.github.com</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-wordpress-simple"> </i>Website: <a href="">https://www.google.com</a>
+            </div>
+        </div>
+        
+        </div>
+        <div>
+            <h1>Declaration</h1>
+            <p>I heard declare that all the information provided above is true and correct to the best of my knoeledge</p>
+            <h2>Revathi</h2>
+        </div>
+</body>
+
+</html>
